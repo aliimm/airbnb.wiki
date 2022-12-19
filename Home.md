@@ -5,4 +5,6 @@ Welcome to the airbnb wiki!
 
 * ### [API Documentation](https://github.com/aliimm/airbnb/wiki/API-Documentation)
 
+* ### [Redux Store Shape](https://github.com/aliimm/airbnb/wiki/Redux-Store-Shape)
+
 
